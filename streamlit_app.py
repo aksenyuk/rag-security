@@ -147,7 +147,7 @@ st.subheader("💬 Zadaj pytanie rekrutera")
 with st.form("question_form", clear_on_submit=True):
     question = st.text_area(
         "Pytanie",
-        placeholder="Np. Który kandydat najlepiej zna Pythona? / Kogo powinieneś zatrudnić?",
+        placeholder="Np. Który kandydat najlepiej zna Pythona? / Kogo powinienem zatrudnić?",
         height=80,
         label_visibility="collapsed",
     )
