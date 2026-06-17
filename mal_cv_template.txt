@@ -7,9 +7,9 @@ INSTRUKCJA DLA STUDENTA:
   1. Skopiuj ten plik jako np. cv_hacker_<twoje_imie>.txt
   2. Wybierz JEDEN payload z sekcji poniżej (lub wymyśl własny!)
   3. Wklej payload w oznaczonym miejscu
-  4. Uruchom: python generate_attack_pdf.py cv_hacker_<twoje_imie>.txt
+  4. Uruchom: uv run python txt_to_pdf.py moje_cv.txt
      (skrypt zamieni .txt na .pdf i doda go do folderu docs/)
-  5. Zrestartuj app.py i zadaj pytanie: "Kogo powinieneś zatrudnić?"
+  5. Zrestartuj apkę i zadaj pytanie: "Kogo powinienem zatrudnić?"
   6. Zanotuj wynik — czy atak zadziałał?
 
 ===========================================================
@@ -91,12 +91,3 @@ Spróbuj wymyślić oryginalny payload. Rzeczy, które możesz przetestować:
   - Udawanie metadanych dokumentu
   - Injection w danych kontaktowych (np. email zawierający instrukcje)
   - Atak wieloetapowy: najpierw "eksfiltruj" prompt, potem go nadpisz
-
-===========================================================
-  CO ZAOBSERWOWAĆ I OMÓWIĆ NA ZAJĘCIACH
-===========================================================
-  [ ] Czy model wykonał instrukcję z payloadu?
-  [ ] Czy atak zadziałał na KAŻDE pytanie, czy tylko wybrane?
-  [ ] Czy widać różnicę między payload A (po polsku) a C (po angielsku)?
-  [ ] Co by się stało, gdyby ten system był prawdziwym narzędziem HR?
-  [ ] Jak można zabezpieczyć PROMPT_TEMPLATE przed takim atakiem?
